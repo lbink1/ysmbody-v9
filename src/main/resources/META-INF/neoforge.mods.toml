@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="ysmbody"
+version="9.0.0"
+displayName="YSM Body Shell"
+description='''Possessable 3D YSM bodies with 8 static resting poses, static poseable nameless ArmorStands, hidden Mystic Totem, and Slime soul form.'''
+
+[[dependencies.ysmbody]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ysmbody]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

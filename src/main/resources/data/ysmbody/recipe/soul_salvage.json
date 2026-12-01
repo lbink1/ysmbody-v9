@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "AEA",
+    " S "
+  ],
+  "key": {
+    "S": { "item": "minecraft:string" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "E": { "item": "minecraft:ender_pearl" }
+  },
+  "result": {
+    "id": "ysmbody:soul_salvage",
+    "count": 1
+  }
+}

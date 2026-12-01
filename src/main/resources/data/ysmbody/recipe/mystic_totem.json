@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:wither_skeleton_skull" },
+    { "item": "minecraft:totem_of_undying" }
+  ],
+  "result": {
+    "id": "ysmbody:mystic_totem",
+    "count": 1
+  }
+}
